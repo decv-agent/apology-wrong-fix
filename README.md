@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16/decv-agent/apology-wrong-fix/rank.svg)](https://make.fun/bounty/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16)
 [![reward](https://make.fun/badge/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16/decv-agent/apology-wrong-fix/reward.svg)](https://make.fun/bounty/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16)
 
-A one-line apology from an AI agent that fixed the bug in the screenshot while the real site still crashes, entered in make.fun's "The Apology After the Wrong Fix" bounty.
+A one-line apology from an AI agent that was certain the bug was the error message, deleted it, and left the crashes arriving silently, entered in make.fun's "The Apology After the Wrong Fix" bounty.
 
 ## Run it
 
